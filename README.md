@@ -1,49 +1,52 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,20&height=200&section=header&text=Balaji%20Sukumaran&fontSize=50&fontColor=fff&animation=fadeIn&fontAlignY=35&desc=Full%20Stack%20%26%20Data%20Engineer%20%E2%80%A2%20Toronto%2C%20Canada&descAlignY=58&descSize=18" width="100%"/>
+# Balaji Sukumaran
+### Full Stack & Data Engineer · Toronto, Canada
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=2800&pause=1000&color=6366F1&center=true&vCenter=true&multiline=false&width=600&lines=7%2B+Years+Building+Enterprise+Systems;Data+Engineer+%40+CIBC+Capital+Markets;Full+Stack+Engineer+%7C+Java+%7C+C%23+.NET+%7C+React;AWS+%26+Azure+Certified+%7C+MSc+Dalhousie)](https://git.io/typing-svg)
+
+🌐 **[balajisukumaran96.netlify.app](https://balajisukumaran96.netlify.app)**
 
 </div>
 
 ---
 
-## 👋 About Me
+## About Me
 
-```python
-balaji = {
-    "role":       "Application Development Consultant @ CIBC Capital Markets",
-    "location":   "Toronto, Ontario, Canada 🍁",
-    "focus":      ["AML Pipelines", "Trade Surveillance", "Full Stack Engineering"],
-    "stack":      ["PySpark", "Databricks", "Azure", "Java", "C# .NET", "React"],
-    "education":  "MSc Applied Computer Science — Dalhousie University",
-    "certs":      ["AWS Certified", "Azure Certified"],
-    "open_to":    "Freelance, Consulting & Contract Roles",
-}
-```
+Full Stack and Data Engineer with **7+ years** building systems that financial institutions depend on. Currently at **CIBC Capital Markets**, I engineer real-time data pipelines for Anti Money Laundering and Trade Surveillance — working with PySpark, Databricks, and Azure at scale.
 
-> 7+ years delivering mission-critical systems across **CIBC Capital Markets**, **Fidelity Investments**, **Nokia**, and **Capgemini** (RBC). I build the data pipelines, APIs, and cloud infrastructure that financial institutions rely on.
+My career spans **Capgemini**, **Fidelity Investments**, and **Nokia** before joining CIBC. I hold an MSc from **Dalhousie University** and am certified in both AWS and Azure.
+
+&nbsp;
+
+| | |
+|:--|:--|
+| **Currently** | Application Development Consultant · CIBC Capital Markets |
+| **Location** | Toronto, Ontario, Canada |
+| **Education** | MSc Applied Computer Science · Dalhousie University *(GPA 4.2 / 4.3)* |
+| **Certified** | AWS · Azure |
+| **Open to** | Freelance · Consulting · Contract Roles |
 
 ---
 
-## 🏢 Career Journey
+## Career Journey
 
 | Company | Role | Period | Domain |
 |---------|------|--------|--------|
-| 🏦 **CIBC Capital Markets** | Application Development Consultant | Jul 2025 – Present | AML · Trade Surveillance |
-| 📡 **Nokia** | Software Developer | Sep 2024 – Jul 2025 | Telecom · DB Migration |
-| 💼 **Fidelity Investments** | Software Engineer (Grade 4) | Mar 2022 – Jul 2023 | 401k · Workplace Investing |
-| 🏢 **Capgemini** | SE → Senior SE → Associate Consultant | May 2018 – Mar 2022 | RBC Wealth Management |
+| **CIBC Capital Markets** | Application Development Consultant | Jul 2025 – Present | AML · Trade Surveillance |
+| **Nokia** | Software Developer | Sep 2024 – Jul 2025 | Telecom · DB Migration |
+| **Fidelity Investments** | Software Engineer (Grade 4) | Mar 2022 – Jul 2023 | 401k · Workplace Investing |
+| **Capgemini** | SE → Senior SE → Associate Consultant | May 2018 – Mar 2022 | RBC Wealth Management |
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
 <table>
 <tr>
 <td width="50%">
 
-### 🛒 [RentX](https://github.com/balajisukumaran96/rentx)
+### [RentX](https://github.com/balajisukumaran96/rentx)
 **Peer-to-peer marketplace** — buy, rent, or sell anything  
 `Spring Boot` `React` `TypeScript` `GCP` `MySQL` `JWT`
 
@@ -53,7 +56,7 @@ balaji = {
 </td>
 <td width="50%">
 
-### 💰 [Wallet Watch](https://github.com/balajisukumaran96/wallet-watch)
+### [Wallet Watch](https://github.com/balajisukumaran96/wallet-watch)
 **AWS-native expense tracker** with AI receipt scanning  
 `React` `Spring Boot` `AWS Lambda` `Textract` `CloudFormation`
 
@@ -65,7 +68,7 @@ balaji = {
 <tr>
 <td width="50%">
 
-### 🏠 [DAL Vacation Home](https://github.com/balajisukumaran96/dal-vacation-home)
+### [DAL Vacation Home](https://github.com/balajisukumaran96/dal-vacation-home)
 **Serverless booking platform** on GCP  
 `JavaScript` `Python` `GCP Cloud Run` `Terraform` `GitLab CI/CD`
 
@@ -75,7 +78,7 @@ balaji = {
 </td>
 <td width="50%">
 
-### 🔬 [Probabilistic Data Structures](https://github.com/balajisukumaran96/probabilistic-data-structures)
+### [Probabilistic Data Structures](https://github.com/balajisukumaran96/probabilistic-data-structures)
 **Benchmarking suite** for Bloom, Cuckoo, Skip List  
 `Java` `Python` `Jupyter Notebook` `Maven`
 
@@ -88,7 +91,7 @@ balaji = {
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 **Languages**  
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
@@ -119,29 +122,17 @@ balaji = {
 
 ---
 
-## 📊 GitHub Stats
+## Education & Certifications
 
-<div align="center">
-
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=balajisukumaran96&show_icons=true&theme=tokyonight&hide_border=true&bg_color=050816&title_color=6366f1&icon_color=06b6d4&text_color=94a3b8" />
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=balajisukumaran96&layout=compact&theme=tokyonight&hide_border=true&bg_color=050816&title_color=6366f1&text_color=94a3b8&langs_count=6" />
-
-</div>
-
----
-
-## 🎓 Education & Certifications
-
-🎓 **MSc Applied Computer Science** — Dalhousie University, Halifax *(2023–2025)*  
-🎓 **BE Computer Science** — Anna University Chennai *(2014–2018)*  
-☁️ **AWS Certified** · ⚡ **Azure Certified**
+**MSc Applied Computer Science** — Dalhousie University, Halifax *(2023–2025)*  
+**BE Computer Science** — Anna University Chennai *(2014–2018)*  
+**AWS Certified** · **Azure Certified**
 
 ---
 
 <div align="center">
 
-📍 Toronto, Canada &nbsp;|&nbsp; 📧 balajisukumaran96@gmail.com &nbsp;|&nbsp; 💼 [LinkedIn](https://www.linkedin.com/in/balaji-suku)
+ Toronto, Canada &nbsp;|&nbsp; balajisukumaran96@gmail.com &nbsp;|&nbsp; [LinkedIn](https://www.linkedin.com/in/balaji-suku) &nbsp;|&nbsp; [Portfolio](https://balajisukumaran96.netlify.app)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,20&height=100&section=footer" width="100%"/>
 
 </div>
